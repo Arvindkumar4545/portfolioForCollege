@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Portfolio</title>
+    <meta name="description" content="Personal web portfolio">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+  </head>
+  <body class="bg-body text-body" style="font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">MyPortfolio</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item ms-lg-3"><a class="btn btn-light btn-sm fw-semibold" href="#contact">Hire Me</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="pt-7 pb-5 bg-gradient-primary text-white">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-7">
+            <h1 class="display-5 fw-bold mb-3">Hi, I'm <span class="text-accent">Your Name</span></h1>
+            <p class="lead mb-4">Front-end developer crafting responsive, accessible web experiences using modern HTML, CSS, and Bootstrap.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="#projects" class="btn btn-light btn-lg">View Projects</a>
+              <a href="#contact" class="btn btn-outline-light btn-lg">Get in Touch</a>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5 text-center">
+            <div class="hero-avatar mx-auto">
+              <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=600&auto=format&fit=crop" class="img-fluid rounded-4 shadow-lg" alt="Developer illustration">
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-6">
+            <h2 class="h1 fw-bold mb-3">About Me</h2>
+            <p class="text-secondary mb-3">I specialize in building clean, responsive UIs with a focus on usability and performance. I enjoy transforming ideas into elegant, maintainable code.</p>
+            <ul class="list-unstyled mb-0 small text-secondary">
+              <li class="mb-2">• Based in: Your City</li>
+              <li class="mb-2">• Open to: Freelance & Full-time</li>
+              <li class="mb-2">• Interests: Design systems, accessibility, animations</li>
+            </ul>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="info-card p-4 rounded-4 h-100">
+                  <div class="fs-1">🎯</div>
+                  <div class="fw-semibold mt-2">Pixel-perfect</div>
+                  <div class="text-secondary small">Attention to detail in every component.</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="info-card p-4 rounded-4 h-100">
+                  <div class="fs-1">⚡</div>
+                  <div class="fw-semibold mt-2">Performance</div>
+                  <div class="text-secondary small">Optimized layouts and assets.</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="info-card p-4 rounded-4 h-100">
+                  <div class="fs-1">🔒</div>
+                  <div class="fw-semibold mt-2">Accessibility</div>
+                  <div class="text-secondary small">Inclusive, keyboard-friendly UIs.</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="info-card p-4 rounded-4 h-100">
+                  <div class="fs-1">🧩</div>
+                  <div class="fw-semibold mt-2">Reusable</div>
+                  <div class="text-secondary small">Composable Bootstrap components.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-5 bg-body-tertiary">
+      <div class="container">
+        <div class="row justify-content-between align-items-start g-4">
+          <div class="col-12 col-lg-6">
+            <h2 class="h1 fw-bold mb-3">Skills</h2>
+            <p class="text-secondary">A snapshot of my core skills. Continuously learning and evolving.</p>
+            <div class="mt-4">
+              <div class="d-flex justify-content-between small"><span>HTML5</span><span>95%</span></div>
+              <div class="progress rounded-3 mb-3" style="height: 10px;">
+                <div class="progress-bar bg-primary" role="progressbar" style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+              <div class="d-flex justify-content-between small"><span>CSS3 / SCSS</span><span>90%</span></div>
+              <div class="progress rounded-3 mb-3" style="height: 10px;">
+                <div class="progress-bar bg-success" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+              <div class="d-flex justify-content-between small"><span>Bootstrap</span><span>92%</span></div>
+              <div class="progress rounded-3 mb-3" style="height: 10px;">
+                <div class="progress-bar bg-info" role="progressbar" style="width: 92%" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+              <div class="d-flex justify-content-between small"><span>UI/UX</span><span>85%</span></div>
+              <div class="progress rounded-3" style="height: 10px;">
+                <div class="progress-bar bg-warning" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5">
+            <div class="p-4 bg-white rounded-4 shadow-sm">
+              <h3 class="h5 mb-3">Highlights</h3>
+              <ul class="list-unstyled small mb-0 text-secondary">
+                <li class="mb-2">• Responsive-first approach</li>
+                <li class="mb-2">• Cross-browser compatibility</li>
+                <li class="mb-2">• Semantic, accessible markup</li>
+                <li class="mb-2">• Reusable components</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-5">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+          <div>
+            <h2 class="h1 fw-bold mb-0">Projects</h2>
+            <p class="text-secondary mb-0">Some recent work and experiments.</p>
+          </div>
+          <a class="btn btn-outline-primary" href="#">See all</a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card project-card h-100">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Project 1">
+              <div class="card-body">
+                <h5 class="card-title">Landing Page</h5>
+                <p class="card-text text-secondary">Responsive marketing page with smooth sections and CTAs.</p>
+              </div>
+              <div class="card-footer bg-white border-0 d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-primary">Preview</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card project-card h-100">
+              <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Project 2">
+              <div class="card-body">
+                <h5 class="card-title">Portfolio Theme</h5>
+                <p class="card-text text-secondary">Clean, minimal theme using Bootstrap utilities.</p>
+              </div>
+              <div class="card-footer bg-white border-0 d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-primary">Preview</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card project-card h-100">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Project 3">
+              <div class="card-body">
+                <h5 class="card-title">Dashboard UI</h5>
+                <p class="card-text text-secondary">Card-based layout with responsive grid and states.</p>
+              </div>
+              <div class="card-footer bg-white border-0 d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-primary">Preview</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card project-card h-100">
+              <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Project 4">
+              <div class="card-body">
+                <h5 class="card-title">Component Library</h5>
+                <p class="card-text text-secondary">Reusable components styled with utility classes.</p>
+              </div>
+              <div class="card-footer bg-white border-0 d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-primary">Preview</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card project-card h-100">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Project 5">
+              <div class="card-body">
+                <h5 class="card-title">E-commerce UI</h5>
+                <p class="card-text text-secondary">Grid, cards, and responsive filters.</p>
+              </div>
+              <div class="card-footer bg-white border-0 d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-primary">Preview</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card project-card h-100">
+              <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Project 6">
+              <div class="card-body">
+                <h5 class="card-title">Blog Template</h5>
+                <p class="card-text text-secondary">Article layout with typography and tags.</p>
+              </div>
+              <div class="card-footer bg-white border-0 d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-primary">Preview</a>
+                <a href="#" class="btn btn-sm btn-outline-secondary">Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5 bg-body-tertiary">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-lg-6">
+            <h2 class="h1 fw-bold mb-3">Contact</h2>
+            <p class="text-secondary">Have a project in mind or just want to say hi? Fill the form and I'll get back to you.</p>
+            <form class="mt-3" action="mailto:you@example.com" method="post" enctype="text/plain">
+              <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" name="name" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="p-4 bg-white rounded-4 shadow-sm h-100">
+              <h3 class="h5">Elsewhere</h3>
+              <ul class="list-unstyled small text-secondary mb-0">
+                <li class="mb-2">• Email: you@example.com</li>
+                <li class="mb-2">• GitHub: github.com/yourhandle</li>
+                <li class="mb-2">• LinkedIn: linkedin.com/in/yourhandle</li>
+                <li class="mb-2">• Location: Your City</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 border-top">
+      <div class="container d-flex flex-column flex-sm-row align-items-center justify-content-between gap-2">
+        <div class="small text-secondary">© <span id="year"></span> Your Name. All rights reserved.</div>
+        <div class="d-flex gap-3 small">
+          <a href="#home" class="link-secondary text-decoration-none">Back to top</a>
+          <a href="#projects" class="link-secondary text-decoration-none">Projects</a>
+          <a href="#contact" class="link-secondary text-decoration-none">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Set current year in footer without external JS frameworks
+      document.addEventListener('DOMContentLoaded', function () {
+        var yearEl = document.getElementById('year');
+        if (yearEl) {
+          yearEl.textContent = new Date().getFullYear();
+        }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  </body>
+</html>
+
+
